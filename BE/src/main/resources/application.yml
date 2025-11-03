@@ -1,0 +1,11 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/cafe_db
+
+jwt:
+  secret: TXlTdXBlclNlY3VyZUNhZmVLZXkyMDI1V2l0aDMyUGx1c0NoYXJzRm9ySldUIUAjQUJDMTIz
+  expiration: 86400000
+
+server:
+  port: 8080
